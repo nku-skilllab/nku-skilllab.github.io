@@ -20,8 +20,8 @@ repos:
     paper: /publication/2024-cikm-chain-of-layer/
     venue: CIKM 2024
     tags: ["Taxonomy Induction", "LLM Prompting"]
-  - name: SkillLab-NKU
-    github: SkillLab-NKU
+  - name: nku-skilllab
+    github: nku-skilllab
     description: The lab's GitHub organisation, where new projects will be released.
     tags: ["Organization"]
 ---

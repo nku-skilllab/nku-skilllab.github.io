@@ -11,7 +11,7 @@ organizations:
 social:
 - icon: github
   icon_pack: fab
-  link: https://github.com/SkillLab-NKU
+  link: https://github.com/nku-skilllab
 - icon: envelope
   icon_pack: fas
   link: '#contact'

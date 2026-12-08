@@ -24,7 +24,7 @@ hugo server
 
 ## 发布
 
-1. 将项目全部文件上传到 `SkillLab-NKU/SkillLab-NKU.github.io` 仓库根目录。
+1. 将项目全部文件上传到 `nku-skilllab/nku-skilllab.github.io` 仓库根目录。
 2. 在仓库 **Settings → Pages** 中把 Source 设为 **GitHub Actions**。
 3. 推送到 `main` 后，`.github/workflows/hugo.yml` 会安装与 HKU-CG 相同的 Hugo Extended 0.128.0 和 Dart Sass 1.77.5，然后构建并发布。
 
