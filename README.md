@@ -1,41 +1,26 @@
-# Skill Lab · Research Modern
+# SKILL Lab
 
-这是在 HKU-CG 同款 Wowchemy 4.8.0 模板上制作的 SKILL Lab（Structural Knowledge & Intelligent Language Lab）现代研究版。网站使用南开大学官方校名标识与南开紫品牌色，以冷白、雾灰和 THUNLP 风格双面翻转卡片呈现研究方向，精选论文直接使用论文方法图，同时保留原生页面类型、搜索、论文筛选、团队成员页面和日夜模式。
+**Structural Knowledge & Intelligent Language Lab**
 
-原始 HKU 风格版本仍保存在相邻目录 `SkillLab-NKU-HKU-Wowchemy`，本目录为独立方案，不会覆盖原版。
+College of Computer Science, Nankai University
 
-模板来源和保留范围见 [UPSTREAM.md](UPSTREAM.md)，MIT 许可证见 [LICENSE.md](LICENSE.md)。
+[Visit our website](https://nku-skilllab.github.io/) · [Explore our GitHub organization](https://github.com/nku-skilllab)
 
-## 本地预览
+SKILL Lab studies structural knowledge, information retrieval, natural language processing, large language model reasoning, and model alignment. Our goal is to advance reliable and interpretable language intelligence through research grounded in structured knowledge.
 
-需要：
+This repository contains the source code and content for the [SKILL Lab website](https://nku-skilllab.github.io/). The site introduces our research, shares publications and open-source work, and provides updates about the group.
 
-- Hugo Extended 0.128.0
-- Go
-- Dart Sass 1.77.5
+## Explore the website
 
-在项目目录运行：
+- [Research and group](https://nku-skilllab.github.io/group/)
+- [Publications](https://nku-skilllab.github.io/publication/)
+- [People](https://nku-skilllab.github.io/people/)
+- [Open-source projects](https://nku-skilllab.github.io/open-source/)
+- [News](https://nku-skilllab.github.io/talk/)
+- [Join us](https://nku-skilllab.github.io/join/)
 
-```powershell
-hugo server
-```
+For inquiries, contact [SkillNKU@outlook.com](mailto:SkillNKU@outlook.com).
 
-然后打开 `http://localhost:1313/`。首次运行需要联网下载固定版本的 Wowchemy Hugo Module。
+## About this repository
 
-## 发布
-
-1. 将项目全部文件上传到 `nku-skilllab/nku-skilllab.github.io` 仓库根目录。
-2. 在仓库 **Settings → Pages** 中把 Source 设为 **GitHub Actions**。
-3. 推送到 `main` 后，`.github/workflows/hugo.yml` 会安装与 HKU-CG 相同的 Hugo Extended 0.128.0 和 Dart Sass 1.77.5，然后构建并发布。
-
-## 日常内容位置
-
-- 实验室简介：`content/authors/admin/_index.md`
-- 导师与成员：`content/authors/<name>/_index.md`
-- 新闻：`content/talk/<news>/index.md`
-- 论文：`content/publication/<paper>/index.md`
-- 首页区块：`content/home/*.md`
-- 菜单：`config/_default/menus.toml`
-- 主题与联系方式：`config/_default/params.toml`
-
-详细字段示例见 [CONTENT-GUIDE.md](CONTENT-GUIDE.md)。
+The website is built with Hugo and Wowchemy and published to GitHub Pages through [GitHub Actions](.github/workflows/hugo.yml). Site content lives in [`content/`](content/), and the theme configuration lives in [`config/_default/`](config/_default/). See the [content maintenance guide](CONTENT-GUIDE.md) for editing details, [upstream notes](UPSTREAM.md) for template attribution, and the [MIT license](LICENSE.md) for licensing information.
